@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" role="img" aria-label="LeetCode Runtime and Memory Beats Chart">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="918" height="378" rx="14" fill="url(#bgGrad2)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="28" y="34" fill="#f0f6fc" font-size="17" font-weight="700">Runtime &amp; Memory Beats by Problem (%)</text>
+
+  <!-- Legend -->
+  <rect x="592" y="22" width="12" height="12" rx="3" fill="#58a6ff"/>
+  <text x="610" y="33" fill="#c9d1d9" font-size="12">Time Beats</text>
+  <rect x="698" y="22" width="12" height="12" rx="3" fill="#a371f7"/>
+  <text x="716" y="33" fill="#c9d1d9" font-size="12">Memory Beats</text>
+  <line x1="816" y1="28" x2="836" y2="28" stroke="#3fb950" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="842" y="33" fill="#c9d1d9" font-size="12">Avg Time</text>
+
+  <line x1="28" y1="48" x2="892" y2="48" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Gridlines -->
+  
+    <line x1="58" y1="304.0" x2="888" y2="304.0" stroke="#21262d" stroke-width="1"/>
+    <text x="48" y="308.0" fill="#8b949e" font-size="11" text-anchor="end">0%</text>
+    <line x1="58" y1="246.5" x2="888" y2="246.5" stroke="#21262d" stroke-width="1"/>
+    <text x="48" y="250.5" fill="#8b949e" font-size="11" text-anchor="end">25%</text>
+    <line x1="58" y1="189.0" x2="888" y2="189.0" stroke="#21262d" stroke-width="1"/>
+    <text x="48" y="193.0" fill="#8b949e" font-size="11" text-anchor="end">50%</text>
+    <line x1="58" y1="131.5" x2="888" y2="131.5" stroke="#21262d" stroke-width="1"/>
+    <text x="48" y="135.5" fill="#8b949e" font-size="11" text-anchor="end">75%</text>
+    <line x1="58" y1="74.0" x2="888" y2="74.0" stroke="#21262d" stroke-width="1"/>
+    <text x="48" y="78.0" fill="#8b949e" font-size="11" text-anchor="end">100%</text>
+
+  <!-- Average reference lines -->
+  <line x1="58" y1="119.0" x2="888" y2="119.0" stroke="#3fb950" stroke-width="1.4" stroke-dasharray="5 4" opacity="0.85"/>
+  <line x1="58" y1="181.4" x2="888" y2="181.4" stroke="#d2a8ff" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.7"/>
+
+  <!-- Bars -->
+  
+    <g>
+      <title>#744 Find Smallest Letter Greater Than Target — Time Beats: 100.00%, Memory Beats: 96.48%</title>
+      <rect x="64.8" y="74.0" width="14" height="230.0" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="80.8" y="82.1" width="14" height="221.9" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="79.8" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#744</text>
+    </g>
+    <g>
+      <title>#704 Binary Search — Time Beats: 100.00%, Memory Beats: 66.26%</title>
+      <rect x="108.5" y="74.0" width="14" height="230.0" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="124.5" y="151.6" width="14" height="152.4" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="123.5" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#704</text>
+    </g>
+    <g>
+      <title>#35 Search Insert Position — Time Beats: 100.00%, Memory Beats: 62.16%</title>
+      <rect x="152.2" y="74.0" width="14" height="230.0" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="168.2" y="161.0" width="14" height="143.0" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="167.2" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#35</text>
+    </g>
+    <g>
+      <title>#2413 Smallest Even Multiple — Time Beats: 100.00%, Memory Beats: 61.33%</title>
+      <rect x="195.9" y="74.0" width="14" height="230.0" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="211.9" y="162.9" width="14" height="141.1" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="210.9" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#2413</text>
+    </g>
+    <g>
+      <title>#1281 Subtract the Product and Sum of Digits of an Integer — Time Beats: 100.00%, Memory Beats: 10.83%</title>
+      <rect x="239.6" y="74.0" width="14" height="230.0" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="255.6" y="279.1" width="14" height="24.9" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="254.6" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#1281</text>
+    </g>
+    <g>
+      <title>#2469 Convert the Temperature — Time Beats: 100.00%, Memory Beats: 10.76%</title>
+      <rect x="283.3" y="74.0" width="14" height="230.0" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="299.3" y="279.3" width="14" height="24.7" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="298.3" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#2469</text>
+    </g>
+    <g>
+      <title>#9 Palindrome Number — Time Beats: 100.00%, Memory Beats: 8.60%</title>
+      <rect x="326.9" y="74.0" width="14" height="230.0" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="342.9" y="284.2" width="14" height="19.8" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="341.9" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#9</text>
+    </g>
+    <g>
+      <title>#2235 Add Two Integers — Time Beats: 100.00%, Memory Beats: 6.83%</title>
+      <rect x="370.6" y="74.0" width="14" height="230.0" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="386.6" y="288.3" width="14" height="15.7" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="385.6" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#2235</text>
+    </g>
+    <g>
+      <title>#7 Reverse Integer — Time Beats: 100.00%, Memory Beats: 6.59%</title>
+      <rect x="414.3" y="74.0" width="14" height="230.0" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="430.3" y="288.8" width="14" height="15.2" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="429.3" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#7</text>
+    </g>
+    <g>
+      <title>#202 Happy Number — Time Beats: 99.90%, Memory Beats: 84.96%</title>
+      <rect x="458.0" y="74.2" width="14" height="229.8" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="474.0" y="108.6" width="14" height="195.4" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="473.0" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#202</text>
+    </g>
+    <g>
+      <title>#344 Reverse String — Time Beats: 99.49%, Memory Beats: 81.88%</title>
+      <rect x="501.7" y="75.2" width="14" height="228.8" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="517.7" y="115.7" width="14" height="188.3" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="516.7" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#344</text>
+    </g>
+    <g>
+      <title>#442 Find All Duplicates in an Array — Time Beats: 94.57%, Memory Beats: 71.19%</title>
+      <rect x="545.4" y="86.5" width="14" height="217.5" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="561.4" y="140.3" width="14" height="163.7" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="560.4" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#442</text>
+    </g>
+    <g>
+      <title>#754 Reach a Number — Time Beats: 83.82%, Memory Beats: 58.65%</title>
+      <rect x="589.1" y="111.2" width="14" height="192.8" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="605.1" y="169.1" width="14" height="134.9" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="604.1" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#754</text>
+    </g>
+    <g>
+      <title>#1952 Three Divisors — Time Beats: 81.63%, Memory Beats: 83.07%</title>
+      <rect x="632.7" y="116.3" width="14" height="187.7" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="648.7" y="112.9" width="14" height="191.1" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="647.7" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#1952</text>
+    </g>
+    <g>
+      <title>#645 Set Mismatch — Time Beats: 66.21%, Memory Beats: 75.17%</title>
+      <rect x="676.4" y="151.7" width="14" height="152.3" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="692.4" y="131.1" width="14" height="172.9" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="691.4" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#645</text>
+    </g>
+    <g>
+      <title>#448 Find All Numbers Disappeared in an Array — Time Beats: 55.07%, Memory Beats: 80.50%</title>
+      <rect x="720.1" y="177.3" width="14" height="126.7" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="736.1" y="118.8" width="14" height="185.2" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="735.1" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#448</text>
+    </g>
+    <g>
+      <title>#268 Missing Number — Time Beats: 27.06%, Memory Beats: 62.76%</title>
+      <rect x="763.8" y="241.8" width="14" height="62.2" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="779.8" y="159.7" width="14" height="144.3" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="778.8" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#268</text>
+    </g>
+    <g>
+      <title>#204 Count Primes — Time Beats: 16.52%, Memory Beats: 5.44%</title>
+      <rect x="807.5" y="266.0" width="14" height="38.0" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="823.5" y="291.5" width="14" height="12.5" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="822.5" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#204</text>
+    </g>
+    <g>
+      <title>#905 Sort Array By Parity — Time Beats: 4.26%, Memory Beats: 79.28%</title>
+      <rect x="851.2" y="294.2" width="14" height="9.8" rx="3" fill="#58a6ff" opacity="0.92"/>
+      <rect x="867.2" y="121.7" width="14" height="182.3" rx="3" fill="#a371f7" opacity="0.88"/>
+      <text x="866.2" y="322" fill="#c9d1d9" font-size="10.5" text-anchor="middle">#905</text>
+    </g>
+
+  <!-- Axis labels / Footer note -->
+  <text x="460" y="355" fill="#8b949e" font-size="11" text-anchor="middle">Sorted by Runtime Beats (descending) · Dashed lines indicate Avg Runtime (80.45%) &amp; Avg Memory (53.30%) · Hover bars for details</text>
+</svg>

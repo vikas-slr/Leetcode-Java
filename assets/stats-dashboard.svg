@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img" aria-label="LeetCode Java Statistics Dashboard">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="918" height="358" rx="14" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="28" y="34" fill="#f0f6fc" font-size="17" font-weight="700">LeetCode Java Analytics Dashboard</text>
+  <text x="892" y="34" fill="#8b949e" font-size="12" text-anchor="end">Updated 2026-12-25 · Source: stats.json</text>
+  <line x1="28" y1="48" x2="892" y2="48" stroke="#21262d" stroke-width="1"/>
+
+  <!-- KPI Row -->
+  <rect x="28" y="62" width="204" height="74" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="28" y="62" width="4" height="74" rx="2" fill="#58a6ff"/>
+  <text x="46" y="85" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="0.6">TOTAL SOLVED</text>
+  <text x="46" y="119" fill="#f0f6fc" font-size="29" font-weight="700">19</text>
+  <text x="92" y="118" fill="#8b949e" font-size="12">Java solutions</text>
+
+  <rect x="248" y="62" width="204" height="74" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="248" y="62" width="4" height="74" rx="2" fill="#3fb950"/>
+  <text x="266" y="85" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="0.6">AVG RUNTIME BEATS</text>
+  <text x="266" y="119" fill="#3fb950" font-size="29" font-weight="700">80.45%</text>
+
+  <rect x="468" y="62" width="204" height="74" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="468" y="62" width="4" height="74" rx="2" fill="#a371f7"/>
+  <text x="486" y="85" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="0.6">AVG MEMORY BEATS</text>
+  <text x="486" y="119" fill="#a371f7" font-size="29" font-weight="700">53.30%</text>
+
+  <rect x="688" y="62" width="204" height="74" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="688" y="62" width="4" height="74" rx="2" fill="#ffc01e"/>
+  <text x="706" y="85" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="0.6">100% RUNTIME BEATS</text>
+  <text x="706" y="119" fill="#ffc01e" font-size="29" font-weight="700">9</text>
+  <text x="734" y="118" fill="#8b949e" font-size="12">of 19 problems</text>
+
+  <!-- Left Panel: Difficulty Donut -->
+  <rect x="28" y="152" width="360" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="46" y="177" fill="#f0f6fc" font-size="14" font-weight="600">Difficulty Breakdown</text>
+
+  <g transform="translate(122, 258) rotate(-90)">
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#21262d" stroke-width="16"/>
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#00b8a3" stroke-width="16"
+            stroke-dasharray="277.78 351.86" stroke-dashoffset="0"/>
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#ffc01e" stroke-width="16"
+            stroke-dasharray="74.08 351.86" stroke-dashoffset="-277.78"/>
+  </g>
+  <text x="122" y="255" fill="#f0f6fc" font-size="23" font-weight="700" text-anchor="middle">19</text>
+  <text x="122" y="273" fill="#8b949e" font-size="11" text-anchor="middle">Solved</text>
+
+  <!-- Legend -->
+  <rect x="214" y="222" width="11" height="11" rx="3" fill="#00b8a3"/>
+  <text x="233" y="232" fill="#c9d1d9" font-size="13" font-weight="500">Easy</text>
+  <text x="368" y="232" fill="#8b949e" font-size="12" text-anchor="end">15 (78.9%)</text>
+
+  <rect x="214" y="252" width="11" height="11" rx="3" fill="#ffc01e"/>
+  <text x="233" y="262" fill="#c9d1d9" font-size="13" font-weight="500">Medium</text>
+  <text x="368" y="262" fill="#8b949e" font-size="12" text-anchor="end">4 (21.1%)</text>
+
+  <rect x="214" y="282" width="11" height="11" rx="3" fill="#ff375f"/>
+  <text x="233" y="292" fill="#c9d1d9" font-size="13" font-weight="500">Hard</text>
+  <text x="368" y="292" fill="#8b949e" font-size="12" text-anchor="end">0 (0.0%)</text>
+
+  <!-- Right Panel: Category Breakdown -->
+  <rect x="404" y="152" width="488" height="184" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="420" y="177" fill="#f0f6fc" font-size="14" font-weight="600">Problems by Category</text>
+  
+    <text x="420" y="204" fill="#c9d1d9" font-size="13" font-weight="500">Arrays and Hashing</text>
+    <text x="876" y="204" fill="#8b949e" font-size="12" text-anchor="end">10 (52.6%)</text>
+    <rect x="420" y="211" width="456" height="10" rx="5" fill="#21262d"/>
+    <rect x="420" y="211" width="240.0" height="10" rx="5" fill="#58a6ff">
+      <animate attributeName="width" from="0" to="240.0" dur="0.9s" fill="freeze"/>
+    </rect>
+    <text x="420" y="237" fill="#c9d1d9" font-size="13" font-weight="500">Math</text>
+    <text x="876" y="237" fill="#8b949e" font-size="12" text-anchor="end">7 (36.8%)</text>
+    <rect x="420" y="244" width="456" height="10" rx="5" fill="#21262d"/>
+    <rect x="420" y="244" width="168.0" height="10" rx="5" fill="#a371f7">
+      <animate attributeName="width" from="0" to="168.0" dur="0.9s" fill="freeze"/>
+    </rect>
+    <text x="420" y="270" fill="#c9d1d9" font-size="13" font-weight="500">Two Pointers</text>
+    <text x="876" y="270" fill="#8b949e" font-size="12" text-anchor="end">1 (5.3%)</text>
+    <rect x="420" y="277" width="456" height="10" rx="5" fill="#21262d"/>
+    <rect x="420" y="277" width="24.0" height="10" rx="5" fill="#3fb950">
+      <animate attributeName="width" from="0" to="24.0" dur="0.9s" fill="freeze"/>
+    </rect>
+    <text x="420" y="303" fill="#c9d1d9" font-size="13" font-weight="500">Sorting and Searching</text>
+    <text x="876" y="303" fill="#8b949e" font-size="12" text-anchor="end">1 (5.3%)</text>
+    <rect x="420" y="310" width="456" height="10" rx="5" fill="#21262d"/>
+    <rect x="420" y="310" width="24.0" height="10" rx="5" fill="#f0883e">
+      <animate attributeName="width" from="0" to="24.0" dur="0.9s" fill="freeze"/>
+    </rect>
+</svg>
